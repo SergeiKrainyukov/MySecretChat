@@ -1,5 +1,6 @@
 package ru.yandexpraktikum.blechat.di
 
+import ru.yandexpraktikum.blechat.data.bluetooth.BleClientControllerImpl
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothManager
 import android.content.Context
@@ -10,7 +11,6 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
-import ru.yandexpraktikum.blechat.data.bluetooth.BleClientControllerImpl
 import ru.yandexpraktikum.blechat.data.bluetooth.BleServerControllerImpl
 import ru.yandexpraktikum.blechat.domain.bluetooth.BleClientController
 import ru.yandexpraktikum.blechat.domain.bluetooth.BleServerController
